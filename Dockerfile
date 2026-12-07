@@ -7,8 +7,6 @@ LABEL "maintainer.email"="robertdavey@carpentries.org"
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
-ENV LANG=C.UTF-8 LC_ALL=C.UTF-8
-
 WORKDIR /home/rstudio
 
 # copy over all scripts
