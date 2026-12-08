@@ -505,7 +505,7 @@ jobs:
             lesson-name: Programming with R
 
     name: ${{ matrix.lesson-name }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     defaults:
       run:
         shell: bash # forces 'Git for Windows' on Windows
